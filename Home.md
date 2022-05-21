@@ -8,7 +8,7 @@ The backend for this app is cloud native and serverless. We are using a Lambda f
 Another Lambda is invoked by this SNS message and pushes a notification out to the users.
 
 ## overview of this repo
-This repo contains the code for the frontend mobile application that will receive the push notifications that are sent by the ca-pusher Lambda.
+This repo contains the code for the client mobile application that will receive the push notifications that are sent by the ca-pusher Lambda.
 
 ### details of the application
 Started with the react native creative app scaffold
