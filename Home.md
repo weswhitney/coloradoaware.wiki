@@ -11,4 +11,4 @@ Another Lambda is invoked by this SNS message and pushes a notification out to t
 This repo contains the code for the client mobile application that will receive the push notifications that are sent by the ca-pusher Lambda.
 
 ### details of the application
-Started with the react native creative app scaffold
+Started with the react native create app scaffold typescript version https://github.com/react-native-community/react-native-template-typescript
