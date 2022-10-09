@@ -13,4 +13,6 @@ This repo contains the code for the client mobile application that will receive 
 ### details of the application
 Started with the react native create app scaffold typescript version https://github.com/react-native-community/react-native-template-typescript
 
+SignIn/SignUp with Amazon Cognito
+
 Uses AWS amplify https://docs.amplify.aws/cli/reference/files/
